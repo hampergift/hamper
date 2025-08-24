@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Store</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #0077cc;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 1.8rem;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 20px;
+    }
+    .product-card {
+      background-color: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+    }
+    .product-image {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+    .product-name {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 0 0 8px 0;
+      color: #0077cc;
+    }
+    .product-desc {
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+      flex-grow: 1;
+      color: #555;
+    }
+    .product-price {
+      font-size: 1.25rem;
+      font-weight: bold;
+      color: #27ae60;
+      margin-bottom: 12px;
+    }
+    button.add-to-cart {
+      background-color: #27ae60;
+      border: none;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background-color 0.3s ease;
+    }
+    button.add-to-cart:hover {
+      background-color: #1e8449;
+    }
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      background-color: #0077cc;
+      color: white;
+      margin-top: 50px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    My Simple Store
+  </header>
+  <div class="container">
+    <div class="product-grid">
+      <div class="product-card">
+        <img class="product-image" src="https://images.unsplash.com/photo-1513709630908-e0b7f53df585?auto=format&fit=crop&w=400&q=80" alt="Vintage Camera" />
+        <h2 class="product-name">Vintage Camera</h2>
+        <p class="product-desc">Capture moments with this classic vintage camera. Perfect for analog enthusiasts.</p>
+        <div class="product-price">$120.00</div>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img class="product-image" src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=400&q=80" alt="Stylish Headphones" />
+        <h2 class="product-name">Stylish Headphones</h2>
+        <p class="product-desc">Enjoy quality sound with these comfortable and stylish over-ear headphones.</p>
+        <div class="product-price">$80.00</div>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img class="product-image" src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=400&q=80" alt="Modern Wristwatch" />
+        <h2 class="product-name">Modern Wristwatch</h2>
+        <p class="product-desc">Sleek wristwatch with a minimalistic design. Perfect for everyday wear.</p>
+        <div class="product-price">$150.00</div>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img class="product-image" src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=400&q=80" alt="Leather Backpack" />
+        <h2 class="product-name">Leather Backpack</h2>
+        <p class="product-desc">Durable and trendy leather backpack for work, school, or travel.</p>
+        <div class="product-price">$200.00</div>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+  <footer>
+    &copy; 2025 My Simple Store - All rights reserved
+  </footer>
+</body>
+</html>

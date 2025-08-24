@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baskets of Joy - Luxury Gift Baskets & Hampers</title>
+    <meta name="description" content="Discover our exquisite collection of luxury hampers and gift baskets at Baskets of Joy. Perfect for any occasion - birthdays, holidays, corporate gifts, and more.">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1><i class="fas fa-gift"></i> Baskets of Joy</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link cart-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Curated Baskets that Spread Joy</h1>
+            <p class="hero-subtitle">From gourmet delights to spa luxuries, every basket is crafted to create unforgettable moments of happiness and bring smiles to your loved ones.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Shop Now</a>
+                <a href="#featured" class="btn btn-outline">View Collections</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/products/hero-hamper.jpg" alt="Luxury Gift Hamper" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <div class="hero-placeholder" style="display: none;">
+                <i class="fas fa-gift fa-5x"></i>
+                <p>Premium Gift Hampers</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Joyful Delivery</h3>
+                    <p>Complimentary delivery on orders over ₹6,000 to spread the joy</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Handpicked with Care</h3>
+                    <p>Every item is carefully selected to bring pure joy</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Custom Joy Baskets</h3>
+                    <p>Personalize your basket to create the perfect joyful surprise</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Crafted with Joy</h3>
+                    <p>Every basket is assembled with love to maximize happiness</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="featured" class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Joyful Collections</h2>
+                <p class="section-subtitle">Our most beloved hampers, thoughtfully curated to create moments of pure happiness</p>
+            </div>
+            <div class="products-grid" id="featured-products">
+                <!-- Products will be loaded here via JavaScript -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/products/hamper-1.jpg" alt="Gourmet Deluxe Hamper" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="product-placeholder" style="display: none;">
+                            <i class="fas fa-gift fa-3x"></i>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="btn btn-primary add-to-cart" data-id="1">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Gourmet Joy Basket</h3>
+                        <p class="product-description">A delightful selection of artisanal treats and fine wines to savor</p>
+                        <div class="product-price">₹12,499</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(24 reviews)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/products/hamper-2.jpg" alt="Spa & Wellness Hamper" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="product-placeholder" style="display: none;">
+                            <i class="fas fa-spa fa-3x"></i>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="btn btn-primary add-to-cart" data-id="2">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Blissful Spa Basket</h3>
+                        <p class="product-description">Luxurious spa essentials to bring tranquility and joy</p>
+                        <div class="product-price">₹7,299</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(18 reviews)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/products/hamper-3.jpg" alt="Baby Celebration Hamper" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="product-placeholder" style="display: none;">
+                            <i class="fas fa-baby fa-3x"></i>
+                        </div>
+                        <div class="product-overlay">
+                            <button class="btn btn-primary add-to-cart" data-id="3">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Bundle of Joy Basket</h3>
+                        <p class="product-description">Perfect welcome gift to celebrate new life's precious moments</p>
+                        <div class="product-price">₹5,899</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(31 reviews)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="#products" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Share the Joy with Our Latest Collections</h2>
+                <p>Subscribe to our newsletter and be the first to discover new baskets of joy, exclusive offers, and seasonal surprises.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-gift"></i> Baskets of Joy</h3>
+                    <p>Creating memorable moments of happiness with our carefully curated luxury gift baskets that spread joy to every recipient.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#gourmet">Joy-Filled Gourmet</a></li>
+                        <li><a href="#spa">Blissful Spa Baskets</a></li>
+                        <li><a href="#baby">Bundle of Joy</a></li>
+                        <li><a href="#corporate">Corporate Joy Gifts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#shipping">Shipping Info</a></li>
+                        <li><a href="#returns">Returns</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#support">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Baskets of Joy. All rights reserved. Spreading happiness one basket at a time.</p>
+                <div class="footer-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
